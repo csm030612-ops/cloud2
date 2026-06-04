@@ -106,7 +106,7 @@ export default function PortfolioCard({
 
   // 댓글 삭제 핸들러
   async function handleCommentDelete(commentId: string) {
-    if (!confirm('댓글을 정말 삭제하시겠습니까?')) return
+    if (!window.confirm('댓글을 정말 삭제하시겠습니까?')) return
     const res = await deleteComment(commentId)
     if (res?.error) {
       alert(res.error)
